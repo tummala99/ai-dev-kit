@@ -1,6 +1,6 @@
 ---
 name: databricks-lakebase-autoscale
-description: "Patterns and best practices for Lakebase Autoscaling (next-gen managed PostgreSQL). Use when creating or managing Lakebase Autoscaling projects, configuring autoscaling compute or scale-to-zero, working with database branching for dev/test workflows, implementing reverse ETL via synced tables, or connecting applications to Lakebase with OAuth credentials."
+description: "Patterns and best practices for Lakebase Autoscaling (next-gen managed PostgreSQL). Use when creating or managing Lakebase Autoscaling projects, configuring autoscaling compute or scale-to-zero, working with database branching for dev/test workflows, implementing reverse ETL via synced tables, connecting applications to Lakebase with OAuth credentials, or migrating an existing Lakebase Provisioned database to Autoscaling via pg_dump/pg_restore."
 ---
 
 # Lakebase Autoscaling
@@ -241,6 +241,7 @@ generate_lakebase_credential(endpoint="projects/my-app/branches/production/endpo
 - [computes.md](computes.md) - Compute sizing, autoscaling, and scale-to-zero
 - [connection-patterns.md](connection-patterns.md) - Connection patterns for different use cases
 - [reverse-etl.md](reverse-etl.md) - Synced tables from Delta Lake to Lakebase
+- [references/migration.md](references/migration.md) - Migrating from Lakebase Provisioned via pg_dump/pg_restore (the 5 gotchas + runbook)
 
 ## CLI Quick Reference
 
@@ -304,7 +305,7 @@ These features are NOT yet supported in Lakebase Autoscaling:
 - Stateful AI agents (LangChain memory)
 - Postgres-to-Delta sync (only Delta-to-Postgres reverse ETL)
 - Custom billing tags and serverless budget policies
-- Direct migration from Lakebase Provisioned (use pg_dump/pg_restore or reverse ETL)
+- Direct in-place migration from Lakebase Provisioned (snapshot path via pg_dump/pg_restore is documented in [references/migration.md](references/migration.md))
 
 ## SDK Version Requirements
 
