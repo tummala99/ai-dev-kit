@@ -88,7 +88,7 @@ cycler==0.12.1
     # via matplotlib
 cyclopts==5.0.0a6
     # via fastmcp
-databricks-sdk==0.102.0
+databricks-sdk==0.106.0
     # via
     #   databricks-builder-app
     #   mlflow-skinny
