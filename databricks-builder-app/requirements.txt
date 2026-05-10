@@ -320,7 +320,7 @@ protobuf==4.25.9
     #   mlflow-skinny
     #   mlflow-tracing
     #   opentelemetry-proto
-psycopg==3.3.3
+psycopg==3.3.4
     # via databricks-builder-app
 psycopg-binary==3.3.3 ; implementation_name != 'pypy'
     # via psycopg
